@@ -1,0 +1,57 @@
+{
+  "term": "Fall",
+  "year": "2005",
+  "level": [
+    "Graduate"
+  ],
+  "topics": [
+    [
+      "Science",
+      "Chemistry",
+      "Organic Chemistry"
+    ],
+    [
+      "Science",
+      "Biology",
+      "Biochemistry"
+    ],
+    [
+      "Science",
+      "Biology",
+      "Molecular Biology"
+    ]
+  ],
+  "legacy_uid": "f492dd6e-776f-21ae-3d44-19d4af60f63e",
+  "instructors": {
+    "content": [
+      "2414b3c0-6f31-096e-f2b1-248ea50a8348"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "9a5d108e-2e30-501c-8114-f7387340b52d",
+    "website": "5-451-chemistry-of-biomolecules-i-fall-2005"
+  },
+  "course_title": "Chemistry of Biomolecules I",
+  "hide_download": true,
+  "course_description": "5.451 is a half-semester introduction to natural product biosynthetic pathways. The course covers the assembly of complex polyketide, peptide, terpene and alkaloid structures. Discussion topics include chemical and biochemical strategies used to elucidate natural product pathways.\n",
+  "department_numbers": [
+    "5"
+  ],
+  "extra_course_numbers": "",
+  "primary_course_number": "5.451",
+  "course_image_thumbnail": {
+    "content": "14000ee2-316d-eccd-b217-cc06a7997acf",
+    "website": "5-451-chemistry-of-biomolecules-i-fall-2005"
+  },
+  "hide_download_original": true,
+  "learning_resource_types": [
+    "Problem Sets with Solutions",
+    "Exams with Solutions",
+    "Lecture Notes"
+  ],
+  "site_uid": "bc120ab5-0bae-4bdc-8ac2-7d040758aea5",
+  "site_short_id": "5.451-fall-2005",
+  "site_url_path": "courses/5-451-chemistry-of-biomolecules-i-fall-2005",
+  "title": "Course Metadata"
+}
