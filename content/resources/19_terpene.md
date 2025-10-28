@@ -5,8 +5,6 @@ description: This resource contains terpene biosynthesis, classification of terp
 file: /courses/5-451-chemistry-of-biomolecules-i-fall-2005/c0a3e27704f0232db7e6593f0bcc9b8f_19_terpene.pdf
 file_size: 890844
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

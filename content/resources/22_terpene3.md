@@ -5,8 +5,6 @@ description: This resource contains gibberrellin phytohormone bifunctional enzym
 file: /courses/5-451-chemistry-of-biomolecules-i-fall-2005/176ad2fefd4d56bee4317f49dd58b8fd_22_terpene3.pdf
 file_size: 125942
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

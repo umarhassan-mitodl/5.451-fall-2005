@@ -4,8 +4,6 @@ description: This resource contains solutions for problem set 2.
 file: /courses/5-451-chemistry-of-biomolecules-i-fall-2005/ea5698bd200d9d37c96f8d43675781a8_ps2_sol.pdf
 file_size: 121605
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

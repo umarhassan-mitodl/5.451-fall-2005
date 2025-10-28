@@ -6,8 +6,6 @@ description: 'This resource contains starting materials: amino acids and nucleic
 file: /courses/5-451-chemistry-of-biomolecules-i-fall-2005/0b2cbf0355da729bf0fb6bce8bb751e5_17_tyrosine.pdf
 file_size: 149276
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

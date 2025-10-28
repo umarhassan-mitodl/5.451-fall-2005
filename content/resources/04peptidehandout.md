@@ -5,8 +5,6 @@ description: This resource contains examples of pharmacologically important natu
 file: /courses/5-451-chemistry-of-biomolecules-i-fall-2005/788e04638ea25765948d9efa0670b8ba_04peptidehandout.pdf
 file_size: 2443649
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

@@ -5,8 +5,6 @@ description: 'This resource contains terpene biosynthesis: C20: sesterterpenes, 
 file: /courses/5-451-chemistry-of-biomolecules-i-fall-2005/d1ebd83de92b8449713e9d618d9a721e_21_terpene2.pdf
 file_size: 364024
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

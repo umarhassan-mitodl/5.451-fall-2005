@@ -33,7 +33,6 @@
     "website": "5-451-chemistry-of-biomolecules-i-fall-2005"
   },
   "course_title": "Chemistry of Biomolecules I",
-  "hide_download": true,
   "course_description": "5.451 is a half-semester introduction to natural product biosynthetic pathways. The course covers the assembly of complex polyketide, peptide, terpene and alkaloid structures. Discussion topics include chemical and biochemical strategies used to elucidate natural product pathways.\n",
   "department_numbers": [
     "5"
@@ -44,7 +43,6 @@
     "content": "14000ee2-316d-eccd-b217-cc06a7997acf",
     "website": "5-451-chemistry-of-biomolecules-i-fall-2005"
   },
-  "hide_download_original": true,
   "learning_resource_types": [
     "Problem Sets with Solutions",
     "Exams with Solutions",

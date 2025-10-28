@@ -5,8 +5,6 @@ description: This resource contains 5 problem to test students understanding of 
 file: /courses/5-451-chemistry-of-biomolecules-i-fall-2005/f2fba605e1ace578dd232fe42f10778e_ps1.pdf
 file_size: 100209
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

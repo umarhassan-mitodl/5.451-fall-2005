@@ -5,8 +5,6 @@ description: 'This resource contains flavonoid biosynthesis review, alkaloid bio
 file: /courses/5-451-chemistry-of-biomolecules-i-fall-2005/084fcf8e9a2bf203041e2085a993aa22_16_purine.pdf
 file_size: 549881
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
